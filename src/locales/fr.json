@@ -1,0 +1,283 @@
+{
+  "navigation": {
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "testimonials": "Témoignages",
+    "reviews": "Avis",
+    "store": "Boutique",
+    "signIn": "Se connecter",
+    "joinNow": "Rejoindre maintenant"
+  },
+  "hero": {
+    "badge": "🐾 Nouvel Identifiant Animal 2.0 Disponible",
+    "headline": "L'Écosystème Ultime de Soins pour Animaux",
+    "description": "Gardez vos animaux en sécurité, achetez des produits premium, et connectez-vous avec une communauté aimante de propriétaires d'animaux du monde entier.",
+    "joinNowButton": "Rejoindre maintenant",
+    "learnMoreButton": "En savoir plus",
+    "freeDownload": "Téléchargement gratuit",
+    "downloadIos": "Télécharger pour iOS",
+    "downloadAndroid": "Télécharger pour Android",
+    "accessPlatform": "Accéder à la plateforme en ligne",
+    "findLostPet": "Trouvé un animal perdu ?",
+    "crossPlatform": "Support multi-plateforme",
+    "petRecovery": "Réseau de récupération d'animaux 24/7",
+    "joinFamily": "Rejoignez 100K+ Membres de la Famille Cheebo",
+    "mockup": {
+      "live": "En direct",
+      "scanPetTag": "Scanner l'étiquette de l'animal",
+      "petId": "ID: #PET12345",
+      "maxFound": "Max trouvé !",
+      "ownerContacted": "Propriétaire contacté",
+      "ios": "iOS",
+      "petCommunity": "Communauté d'animaux",
+      "sarah": "Sarah",
+      "adoptedCutie": "Je viens d'adopter ce petit chou ! 🐱",
+      "mike": "Mike",
+      "trainingTips": "Conseils d'entraînement pour chiots ?",
+      "android": "Android"
+    }
+  },
+  "stats": {
+    "users": "+2000",
+    "usersLabel": "Utilisateurs",
+    "veterinarians": "20",
+    "veterinariansLabel": "Vétérinaires",
+    "petProducts": "+1000",
+    "petProductsLabel": "Produits pour animaux",
+    "registeredPets": "+100",
+    "registeredPetsLabel": "Animaux enregistrés"
+  },
+  "problemSolution": {
+    "badge": "Le Problème et Notre Solution",
+    "headline": "Transformer les Soins pour Animaux pour les Familles Modernes",
+    "description": "Nous comprenons les défis auxquels font face les propriétaires d'animaux chaque jour. C'est pourquoi nous avons créé des solutions complètes qui abordent tous les aspects des soins pour animaux.",
+    "problems": {
+      "title": "Les Propriétaires d'Animaux Font Face à de Vrais Défis",
+      "description": "Chaque jour, les familles d'animaux luttent avec des préoccupations de sécurité, un accès limité aux produits, et se sentent isolées dans leur parcours de soins pour animaux.",
+      "lostPets": {
+        "title": "Crise des Animaux Perdus",
+        "description": "Plus de 10 millions d'animaux disparaissent chaque année, beaucoup ne retrouvant jamais leurs familles en raison du manque d'identification appropriée."
+      },
+      "petProducts": {
+        "title": "Accès Limité aux Produits",
+        "description": "Trouver des produits pour animaux de qualité et fiables est difficile, avec des options locales limitées et des choix en ligne écrasants."
+      },
+      "expertGuidance": {
+        "title": "Manque de Conseils d'Experts",
+        "description": "Les propriétaires d'animaux ont du mal à trouver des conseils vétérinaires fiables et des conseils d'experts quand ils en ont le plus besoin."
+      },
+      "community": {
+        "title": "Parentalité d'Animaux Isolée",
+        "description": "Beaucoup de propriétaires d'animaux se sentent isolés dans leur parcours, manquant d'une communauté de soutien pour partager des expériences et obtenir des conseils."
+      },
+      "list": {
+        "lostPets": "10 millions d'animaux disparaissent chaque année",
+        "limitedProducts": "Accès limité aux produits pour animaux de qualité",
+        "isolatedCommunity": "Expérience de parentalité d'animaux isolée",
+        "expensiveCare": "Soins vétérinaires et d'urgence coûteux"
+      }
+    },
+    "solutions": {
+      "title": "Cheebo Résout Tout",
+      "description": "Nous avons créé la plateforme de soins pour animaux la plus complète au monde qui aborde tous les défis auxquels font face les propriétaires d'animaux modernes.",
+      "petIdentifier": {
+        "title": "Identifiant d'Animal Révolutionnaire 2.0",
+        "description": "Technologie QR intelligente qui connecte instantanément les animaux perdus avec leurs familles. Aucune application requise pour les trouveurs - il suffit de scanner et de se connecter."
+      },
+      "cheeboStore": {
+        "title": "Boutique Cheebo Sélectionnée",
+        "description": "Produits pour animaux premium soigneusement sélectionnés par des experts. De la nutrition aux jouets, tout ce dont votre animal a besoin en un seul endroit de confiance."
+      },
+      "expertSupport": {
+        "title": "Support Expert 24/7",
+        "description": "Accès aux professionnels vétérinaires, spécialistes de l'entraînement, et experts en soins pour animaux chaque fois que vous avez besoin de conseils."
+      },
+      "petCommunity": {
+        "title": "Communauté d'Animaux Vibrante",
+        "description": "Connectez-vous avec d'autres propriétaires d'animaux, partagez des expériences, obtenez des conseils, et construisez des amitiés durables dans notre communauté de soutien."
+      },
+      "list": {
+        "smartIdentification": "Technologie révolutionnaire d'Identifiant d'Animal 2.0",
+        "curatedStore": "Boutique sélectionnée avec des produits pour animaux premium",
+        "vibrantCommunity": "Communauté vibrante d'amoureux d'animaux",
+        "expertSupport": "Support vétérinaire expert 24/7"
+      }
+    }
+  },
+  "mainFeature": {
+    "badge": "🏷️ Identifiant Animal 2.0",
+    "headline": "Étiquettes Intelligentes Révolutionnaires",
+    "description": "Notre technologie QR révolutionnaire connecte instantanément les animaux perdus avec leurs familles. Aucune application requise pour les trouveurs - il suffit de scanner et de se connecter.",
+    "features": {
+      "instantContact": "Contact instantané avec les propriétaires d'animaux",
+      "noAppRequired": "Aucune application requise pour les trouveurs",
+      "weatherResistant": "Résistant aux intempéries et durable",
+      "globalNetwork": "Connecté au réseau mondial d'animaux",
+      "instantScanning": {
+        "title": "Scan QR Instantané",
+        "description": "N'importe qui peut scanner l'étiquette de votre animal instantanément sans télécharger d'application - il suffit de pointer et scanner avec l'appareil photo de leur téléphone."
+      },
+      "recoverySuccess": {
+        "title": "99% de Succès de Récupération",
+        "description": "Notre système de notification avancé garantit que les animaux perdus sont réunis avec leurs familles plus rapidement que toute autre méthode."
+      },
+      "emergencyNetwork": {
+        "title": "Réseau d'Urgence 24/7",
+        "description": "Connectez-vous instantanément avec les vétérinaires locaux, refuges, et bénévoles de sauvetage d'animaux dans votre région pendant les urgences."
+      }
+    },
+    "getTagButton": "Obtenez Votre Étiquette",
+    "learnMoreButton": "En savoir plus",
+    "orderButton": "Commander maintenant",
+    "viewDemoButton": "Voir la démo",
+    "petInfo": {
+      "name": "Max",
+      "breed": "Golden Retriever",
+      "owner": "Propriétaire: Sarah Johnson",
+      "phone": "Téléphone: (555) 123-4567",
+      "address": "Adresse: Centre-ville",
+      "contactOwner": "Contacter le propriétaire"
+    }
+  },
+  "features": {
+    "badge": "Écosystème Complet",
+    "headline": "Tout ce dont votre animal a besoin en une seule plateforme",
+    "description": "De la sécurité à la communauté, Cheebo rassemble tous les outils dont les propriétaires d'animaux modernes ont besoin",
+    "petIdentifier": {
+      "title": "Identifiant Animal 2.0",
+      "description": "Étiquettes intelligentes révolutionnaires avec technologie QR qui connectent instantanément les animaux perdus avec leurs familles. Aucune application requise pour les trouveurs."
+    },
+    "cheeboStore": {
+      "title": "Boutique Cheebo",
+      "description": "Produits pour animaux premium sélectionnés par des experts. De la nourriture aux jouets, tout ce dont votre animal a besoin en un seul endroit."
+    },
+    "lostPetRecovery": {
+      "title": "Récupération d'Animaux Perdus",
+      "description": "Réseau de recherche avancé qui aide à réunir les animaux perdus avec leurs familles plus rapidement que jamais."
+    },
+    "petAdoptionHub": {
+      "title": "Centre d'Adoption d'Animaux",
+      "description": "Connectez-vous avec les refuges locaux et trouvez votre compagnon parfait grâce à notre plateforme d'adoption complète."
+    },
+    "communityConnect": {
+      "title": "Connexion Communautaire",
+      "description": "Rejoignez une communauté vibrante d'amoureux d'animaux. Partagez des expériences, obtenez des conseils, et créez des amitiés durables."
+    },
+    "expertSupport": {
+      "title": "Support Expert",
+      "description": "Accès 24/7 aux conseils vétérinaires, conseils d'entraînement, et support d'urgence pour tous vos besoins de soins d'animaux."
+    }
+  },
+  "howItWorks": {
+    "badge": "Comment ça marche",
+    "headline": "Commencez en 3 étapes simples",
+    "description": "Rejoignez la famille Cheebo et donnez à votre animal la protection qu'il mérite",
+    "step1": {
+      "title": "Téléchargez l'application",
+      "description": "Obtenez l'application gratuite Cheebo depuis l'App Store ou Google Play et créez votre compte en quelques minutes"
+    },
+    "step2": {
+      "title": "Inscrivez et ajoutez votre animal",
+      "description": "Créez des profils détaillés avec photos, informations médicales, et contacts d'urgence pour tous vos animaux"
+    },
+    "step3": {
+      "title": "Profitez de l'écosystème Cheebo",
+      "description": "Accédez à notre boutique, communauté, support expert, et commandez votre étiquette intelligente Identifiant Animal 2.0"
+    }
+  },
+  "testimonials": {
+    "badge": "Ce que disent les propriétaires d'animaux",
+    "headline": "Aimé par les propriétaires d'animaux partout",
+    "description": "Rejoignez des milliers de familles d'animaux heureuses qui font confiance à Cheebo",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "Propriétaire de chien",
+      "content": "L'Identifiant Animal de Cheebo a sauvé mon Golden Retriever ! Quelqu'un a scanné son étiquette et je l'ai récupéré en 2 heures. La communauté Cheebo était si soutenante !"
+    },
+    "testimonial2": {
+      "name": "Mike Chen",
+      "role": "Parent de chat",
+      "content": "La Boutique Cheebo a tout ce dont j'ai besoin pour mes chats, et les fonctionnalités communautaires m'aident à me connecter avec d'autres propriétaires d'animaux. J'adore cette plateforme !"
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "Bénévole de refuge",
+      "content": "Le centre d'adoption de Cheebo a révolutionné la façon dont nous connectons les animaux avec les familles. Nous avons trouvé des foyers pour plus de 100 animaux cette année !"
+    }
+  },
+  "finalCta": {
+    "headline": "Rejoignez la famille Cheebo aujourd'hui",
+    "description": "Protégez votre animal avec notre technologie révolutionnaire Identifiant Animal 2.0 et connectez-vous avec une communauté qui se soucie vraiment.",
+    "downloadButton": "Télécharger l'application gratuite",
+    "learnMoreButton": "En savoir plus",
+    "primaryButton": "Commencer gratuitement",
+    "secondaryButton": "Regarder la démo"
+  },
+  "footer": {
+    "description": "L'écosystème ultime de soins pour animaux qui garde vos animaux en sécurité, vous connecte avec une communauté aimante, et fournit tout ce dont vous avez besoin pour vos membres de famille à fourrure.",
+    "product": {
+      "title": "Produit",
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "demo": "Démo",
+      "api": "API"
+    },
+    "company": {
+      "title": "Entreprise",
+      "about": "À propos de nous",
+      "careers": "Carrières",
+      "press": "Presse",
+      "contact": "Contact"
+    },
+    "support": {
+      "title": "Support",
+      "help": "Centre d'aide",
+      "documentation": "Documentation",
+      "community": "Communauté",
+      "status": "Statut"
+    },
+    "legal": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "cookies": "Politique des cookies"
+    },
+    "copyright": "© 2025 Cheebo. Tous droits réservés. Construit avec ❤️ pour les familles d'animaux partout."
+  },
+  "petFinder": {
+    "badge": "🔍 Trouvé un animal perdu ?",
+    "headline": "Aidez à réunir les animaux avec leurs familles",
+    "description": "Scannez le code QR sur l'étiquette d'un animal ou entrez son ID pour vous connecter instantanément avec le propriétaire et l'aider à rentrer chez lui en sécurité.",
+    "enterIdButton": "Entrer l'ID de l'animal",
+    "scanQrButton": "Scanner le code QR",
+    "howItWorksButton": "Comment ça marche",
+    "emergencyText": "Pour les urgences immédiates, contactez votre vétérinaire local ou le contrôle des animaux.",
+    "successStories": "Plus de 10 000 animaux réunis avec leurs familles !",
+    "steps": {
+      "scanQr": {
+        "title": "Scanner le code QR",
+        "description": "Utilisez l'appareil photo de votre téléphone pour scanner l'étiquette de l'animal"
+      },
+      "enterId": {
+        "title": "Entrer l'ID de l'animal",
+        "description": "Tapez le numéro d'ID trouvé sur l'étiquette de l'animal"
+      },
+      "reunite": {
+        "title": "Réunir les familles",
+        "description": "Connectez-vous instantanément avec la famille de l'animal"
+      }
+    }
+  },
+  "cta": {
+    "onlinePlatform": {
+      "headline": "Accédez à votre tableau de bord d'animal",
+      "description": "Gérez les profils de vos animaux, suivez leur santé, et accédez à notre écosystème complet en ligne.",
+      "button": "Lancer l'application web"
+    },
+    "mobileApp": {
+      "headline": "Téléchargez l'application Cheebo",
+      "description": "Obtenez l'expérience Cheebo complète sur votre appareil mobile avec des notifications instantanées et un accès hors ligne.",
+      "iosButton": "Télécharger pour iOS",
+      "androidButton": "Obtenir sur Google Play"
+    }
+  }
+}

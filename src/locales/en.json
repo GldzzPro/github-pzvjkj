@@ -1,0 +1,283 @@
+{
+  "navigation": {
+    "features": "Features",
+    "howItWorks": "How it Works",
+    "testimonials": "Testimonials",
+    "reviews": "Reviews",
+    "store": "Store",
+    "signIn": "Sign In",
+    "joinNow": "Join Now"
+  },
+  "hero": {
+    "badge": "🐾 New Pet Identifier 2.0 Available",
+    "headline": "The Ultimate Pet Care Ecosystem",
+    "description": "Keep your pets safe, shop premium products, and connect with a loving community of pet parents worldwide.",
+    "joinNowButton": "Join Now",
+    "learnMoreButton": "Learn More",
+    "freeDownload": "Free to download",
+    "downloadIos": "Download for iOS",
+    "downloadAndroid": "Download for Android",
+    "accessPlatform": "Access Online Platform",
+    "findLostPet": "Found a Lost Pet?",
+    "crossPlatform": "Cross-platform support",
+    "petRecovery": "24/7 pet recovery network",
+    "joinFamily": "Join 100K+ Cheebo Family Members",
+    "mockup": {
+      "live": "Live",
+      "scanPetTag": "Scan Pet Tag",
+      "petId": "ID: #PET12345",
+      "maxFound": "Max Found!",
+      "ownerContacted": "Owner contacted",
+      "ios": "iOS",
+      "petCommunity": "Pet Community",
+      "sarah": "Sarah",
+      "adoptedCutie": "Just adopted this cutie! 🐱",
+      "mike": "Mike",
+      "trainingTips": "Training tips for puppies?",
+      "android": "Android"
+    }
+  },
+  "stats": {
+    "users": "+2000",
+    "usersLabel": "Users",
+    "veterinarians": "20",
+    "veterinariansLabel": "Veterinarians",
+    "petProducts": "+1000",
+    "petProductsLabel": "Pet Products",
+    "registeredPets": "+100",
+    "registeredPetsLabel": "Registered Pets"
+  },
+  "problemSolution": {
+    "badge": "The Problem & Our Solution",
+    "headline": "Transforming Pet Care for Modern Families",
+    "description": "We understand the challenges pet parents face every day. That's why we've created comprehensive solutions that address every aspect of pet care.",
+    "problems": {
+      "title": "Pet Parents Face Real Challenges",
+      "description": "Every day, pet families struggle with safety concerns, limited product access, and feeling isolated in their pet care journey.",
+      "lostPets": {
+        "title": "Lost Pet Crisis",
+        "description": "Over 10 million pets go missing annually, with many never reuniting with their families due to lack of proper identification."
+      },
+      "petProducts": {
+        "title": "Limited Product Access",
+        "description": "Finding quality, trusted pet products is challenging, with limited local options and overwhelming online choices."
+      },
+      "expertGuidance": {
+        "title": "Lack of Expert Guidance",
+        "description": "Pet parents struggle to find reliable veterinary advice and expert guidance when they need it most."
+      },
+      "community": {
+        "title": "Isolated Pet Parenting",
+        "description": "Many pet parents feel isolated in their journey, lacking a supportive community to share experiences and get advice."
+      },
+      "list": {
+        "lostPets": "10 million pets go missing annually",
+        "limitedProducts": "Limited access to quality pet products",
+        "isolatedCommunity": "Isolated pet parenting experience",
+        "expensiveCare": "Expensive veterinary and emergency care"
+      }
+    },
+    "solutions": {
+      "title": "Cheebo Solves Everything",
+      "description": "We've created the world's most comprehensive pet care platform that addresses every challenge modern pet parents face.",
+      "petIdentifier": {
+        "title": "Revolutionary Pet Identifier 2.0",
+        "description": "Smart QR technology that instantly connects lost pets with their families. No app required for finders - just scan and connect."
+      },
+      "cheeboStore": {
+        "title": "Curated Cheebo Store",
+        "description": "Premium pet products carefully selected by experts. From nutrition to toys, everything your pet needs in one trusted place."
+      },
+      "expertSupport": {
+        "title": "24/7 Expert Support",
+        "description": "Access to veterinary professionals, training specialists, and pet care experts whenever you need guidance."
+      },
+      "petCommunity": {
+        "title": "Vibrant Pet Community",
+        "description": "Connect with fellow pet parents, share experiences, get advice, and build lasting friendships in our supportive community."
+      },
+      "list": {
+        "smartIdentification": "Revolutionary Pet Identifier 2.0 technology",
+        "curatedStore": "Curated store with premium pet products",
+        "vibrantCommunity": "Vibrant community of pet lovers",
+        "expertSupport": "24/7 expert veterinary support"
+      }
+    }
+  },
+  "mainFeature": {
+    "badge": "🏷️ Pet Identifier 2.0",
+    "headline": "Revolutionary Smart Pet Tags",
+    "description": "Our breakthrough QR technology instantly connects lost pets with their families. No app required for finders - just scan and connect.",
+    "features": {
+      "instantContact": "Instant contact with pet owners",
+      "noAppRequired": "No app required for finders",
+      "weatherResistant": "Weather-resistant and durable",
+      "globalNetwork": "Connected to global pet network",
+      "instantScanning": {
+        "title": "Instant QR Scanning",
+        "description": "Anyone can scan your pet's tag instantly without downloading any app - just point and scan with their phone camera."
+      },
+      "recoverySuccess": {
+        "title": "99% Recovery Success",
+        "description": "Our advanced notification system ensures lost pets are reunited with their families faster than any other method."
+      },
+      "emergencyNetwork": {
+        "title": "24/7 Emergency Network",
+        "description": "Connect instantly with local veterinarians, shelters, and pet rescue volunteers in your area during emergencies."
+      }
+     },
+     "getTagButton": "Get Your Tag",
+    "learnMoreButton": "Learn More",
+    "orderButton": "Order Now",
+    "viewDemoButton": "View Demo",
+    "petInfo": {
+      "name": "Max",
+      "breed": "Golden Retriever",
+      "owner": "Owner: Sarah Johnson",
+      "phone": "Phone: (555) 123-4567",
+      "address": "Address: Downtown Area",
+      "contactOwner": "Contact Owner"
+    }
+  },
+  "features": {
+    "badge": "Complete Ecosystem",
+    "headline": "Everything Your Pet Needs in One Platform",
+    "description": "From safety to community, Cheebo brings together all the tools modern pet parents need",
+    "petIdentifier": {
+      "title": "Pet Identifier 2.0",
+      "description": "Revolutionary smart tags with QR technology that instantly connect lost pets with their families. No app required for finders."
+    },
+    "cheeboStore": {
+      "title": "Cheebo Store",
+      "description": "Premium pet products curated by experts. From food to toys, everything your pet needs in one place."
+    },
+    "lostPetRecovery": {
+      "title": "Lost Pet Recovery",
+      "description": "Advanced search network that helps reunite lost pets with their families faster than ever before."
+    },
+    "petAdoptionHub": {
+      "title": "Pet Adoption Hub",
+      "description": "Connect with local shelters and find your perfect companion through our comprehensive adoption platform."
+    },
+    "communityConnect": {
+      "title": "Community Connect",
+      "description": "Join a vibrant community of pet lovers. Share experiences, get advice, and make lasting friendships."
+    },
+    "expertSupport": {
+      "title": "Expert Support",
+      "description": "24/7 access to veterinary advice, training tips, and emergency support for all your pet care needs."
+    }
+  },
+  "howItWorks": {
+    "badge": "How it Works",
+    "headline": "Get Started in 3 Simple Steps",
+    "description": "Join the Cheebo family and give your pet the protection they deserve",
+    "step1": {
+      "title": "Download the App",
+      "description": "Get the free Cheebo app from App Store or Google Play and create your account in minutes"
+    },
+    "step2": {
+      "title": "Register & Add Your Pet",
+      "description": "Create detailed profiles with photos, medical info, and emergency contacts for all your pets"
+    },
+    "step3": {
+      "title": "Enjoy Cheebo Ecosystem",
+      "description": "Access our store, community, expert support, and order your Pet Identifier 2.0 smart tag"
+    }
+  },
+  "testimonials": {
+    "badge": "What Pet Parents Say",
+    "headline": "Loved by Pet Parents Everywhere",
+    "description": "Join thousands of happy pet families who trust Cheebo",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "Dog Owner",
+      "content": "Cheebo's Pet Identifier saved my Golden Retriever! Someone scanned his tag and I had him back within 2 hours. The Cheebo community was so supportive!"
+    },
+    "testimonial2": {
+      "name": "Mike Chen",
+      "role": "Cat Parent",
+      "content": "The Cheebo Store has everything I need for my cats, and the community features help me connect with other pet parents. Love this platform!"
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "Shelter Volunteer",
+      "content": "Cheebo's adoption hub has revolutionized how we connect pets with families. We've found homes for 100+ pets this year!"
+    }
+  },
+  "finalCta": {
+    "headline": "Join the Cheebo Family Today",
+    "description": "Protect your pet with our revolutionary Pet Identifier 2.0 technology and connect with a community that truly cares.",
+    "downloadButton": "Download Free App",
+    "learnMoreButton": "Learn More",
+    "primaryButton": "Get Started Free",
+    "secondaryButton": "Watch Demo"
+  },
+  "footer": {
+    "description": "The ultimate pet care ecosystem that keeps your pets safe, connects you with a loving community, and provides everything you need for your furry family members.",
+    "product": {
+      "title": "Product",
+      "features": "Features",
+      "pricing": "Pricing",
+      "demo": "Demo",
+      "api": "API"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About Us",
+      "careers": "Careers",
+      "press": "Press",
+      "contact": "Contact"
+    },
+    "support": {
+      "title": "Support",
+      "help": "Help Center",
+      "documentation": "Documentation",
+      "community": "Community",
+      "status": "Status"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "copyright": "© 2025 Cheebo. All rights reserved. Built with ❤️ for pet families everywhere."
+  },
+  "petFinder": {
+    "badge": "🔍 Found a Lost Pet?",
+    "headline": "Help Reunite Pets with Their Families",
+    "description": "Scan the QR code on a pet's tag or enter their ID to instantly connect with the owner and help bring them home safely.",
+    "enterIdButton": "Enter Pet ID",
+    "scanQrButton": "Scan QR Code",
+    "howItWorksButton": "How It Works",
+    "emergencyText": "For immediate emergencies, contact your local veterinarian or animal control.",
+    "successStories": "Over 10,000 pets reunited with their families!",
+    "steps": {
+      "scanQr": {
+        "title": "Scan QR Code",
+        "description": "Use your phone camera to scan the pet's tag"
+      },
+      "enterId": {
+        "title": "Enter Pet ID",
+        "description": "Type the ID number found on the pet's tag"
+      },
+      "reunite": {
+        "title": "Reunite Families",
+        "description": "Instantly connect with the pet's family"
+      }
+    }
+  },
+  "cta": {
+    "onlinePlatform": {
+      "headline": "Access Your Pet Dashboard",
+      "description": "Manage your pet profiles, track their health, and access our full ecosystem online.",
+      "button": "Launch Web App"
+    },
+    "mobileApp": {
+      "headline": "Download the Cheebo App",
+      "description": "Get the full Cheebo experience on your mobile device with instant notifications and offline access.",
+      "iosButton": "Download for iOS",
+      "androidButton": "Get it on Google Play"
+    }
+  }
+}
